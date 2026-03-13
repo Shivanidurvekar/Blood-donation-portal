@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Donation Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f3f3;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #ffffff;
+      color: rgb(185, 21, 21);
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      width: 80px;
+      vertical-align: middle;
+    }
+    header h1 {
+      display: inline;
+      font-size: 32px;
+      margin-left: 10px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      box-shadow: 0 0 10px gray;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #d32f2f;
+    }
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0 20px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    input[type="submit"] {
+      background: #d32f2f;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background: #b71c1c;
+    }
+    .link {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .link a {
+      color: #d32f2f;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="blood-donation-logo-pulse-drop-vector-26181394.jpg" alt="Blood Logo">
+    <h1>Blood Donation Portal</h1>
+  </header>
+
+  <div class="container" id="register">
+    <h2>Register</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+      <input type="submit" value="Register">
+    </form>
+    <div class="link">
+      Already have an account? <a href="#login">Login</a>
+    </div>
+  </div>
+
+  <div class="container" id="login">
+    <h2>Login</h2>
+    <form>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+      <input type="submit" value="Login">
+    </form>
+    <div class="link">
+      <a href="#forgot">Forgot Password?</a><br>
+      Don't have an account? <a href="#register">Register</a>
+    </div>
+  </div>
+
+  <div class="container" id="forgot">
+    <h2>Forgot Password</h2>
+    <form>
+      <input type="email" placeholder="Enter your registered email" required>
+      <input type="submit" value="Reset Password">
+    </form>
+    <div class="link">
+      Remember your password? <a href="#login">Login</a>
+    </div>
+  </div>
+
+</body>
+</html>
